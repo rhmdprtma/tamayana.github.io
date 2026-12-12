@@ -1,2 +1,1 @@
-# tamayana.github.io
-https://rhmdprtma.github.io/tamayana/
+https://rhmdprtma.github.io/tamayana.github.io/
